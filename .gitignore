@@ -12,4 +12,7 @@ __pycache__/
 .pytest_cache/
 node_modules/
 .venv/
+db.sqlite3
 coverage/
+frontend/.next/
+local-secrets/
